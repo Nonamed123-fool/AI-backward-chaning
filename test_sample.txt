@@ -1,0 +1,100 @@
+//
+// test sample
+//  AI assignment2
+//
+//  Created by David Sovann on 17/10/2025.
+//
+Test simple 1
+
+Starting interactive mode...
+reasoning>> This is an extended propositional backward chaining
+reasoning>> system. Your knowledge base can only accept
+reasoning>> facts like
+reasoning>> P1^P2^...^Pk=>P, or
+reasoning>> P1vP2v...vPk=>P, or
+reasoning>> P.
+reasoning>> Now please input your knowledge base! When you finish
+reasoning>> your input, just type nil!
+reasoning>>AvB=>E
+reasoning>>A^B=>D
+reasoning>>D^E=>F
+reasoning>>B^E=>F
+reasoning>>A
+reasoning>>B
+reasoning>>C
+reasoning>>nil
+reasoning>> You have finished your input. Now you can test your system!
+reasoning>>F?
+reasoning>>yes
+reasoning>>E?
+reasoning>>yes
+reasoning>>D?
+reasoning>>yes
+reasoning>>P?
+reasoning>>no
+reasoning>>quit
+
+
+Test simple 2
+
+Starting interactive mode...
+reasoning>> This is an extended propositional backward chaining
+reasoning>> system. Your knowledge base can only accept
+reasoning>> facts like
+reasoning>> P1^P2^...^Pk=>P, or
+reasoning>> P1vP2v...vPk=>P, or
+reasoning>> P.
+reasoning>> Now please input your knowledge base! When you finish
+reasoning>> your input, just type nil!
+reasoning>>A^B^C^D=>F
+reasoning>>BvEvG=>F
+reasoning>>H^I=>A
+reasoning>>J^K=>B
+reasoning>>UvTvW=>J
+reasoning>>I^J^T=>P
+reasoning>>I^J^F=>Q
+reasoning>>H
+reasoning>>I
+reasoning>>K
+reasoning>>D
+reasoning>>W
+reasoning>>C
+reasoning>>nil
+reasoning>> You have finished your input. Now you can test your system!
+reasoning>>F?
+reasoning>>yes
+reasoning>>A?
+reasoning>>yes
+reasoning>>B?
+reasoning>>yes
+reasoning>>J?
+reasoning>>yes
+reasoning>>P?
+reasoning>>no
+reasoning>>Q?
+reasoning>>yes
+reasoning>>quit
+
+Test simple 3
+
+Starting interactive mode...
+reasoning>> This is an extended propositional backward chaining
+reasoning>> system. Your knowledge base can only accept
+reasoning>> facts like
+reasoning>> P1^P2^...^Pk=>P, or
+reasoning>> P1vP2v...vPk=>P, or
+reasoning>> P.
+reasoning>> Now please input your knowledge base! When you finish
+reasoning>> your input, just type nil!
+reasoning>>a^b=>c
+reasoning>>cvd=>f
+reasoning>>fvgvhvp=>x
+reasoning>>x^y=>z
+reasoning>>a
+reasoning>>b
+reasoning>>c
+reasoning>>nil
+reasoning>> You have finished your input. Now you can test your system!
+reasoning>>z?
+reasoning>>no
+reasoning>>quit
